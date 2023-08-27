@@ -20,4 +20,4 @@ There are functions defined for BCD addition and subtraction in `fixed.c`.
 - addBCD
 - subBCD
 
-Binary Coded Decimals are stored as an array of `uint8_t` values.
+Binary Coded Decimals are stored as an array of `uint8_t` values for digits.
