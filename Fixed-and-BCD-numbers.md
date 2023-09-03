@@ -8,7 +8,6 @@ There are some functions declared in `fixed.c` for working with fixed numbers. T
 - abs
 - sign
 
-
 There are also other functions defined but they shouldn't be used as they aren't efficient enough.
 
 - mul
