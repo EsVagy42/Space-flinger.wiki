@@ -1,4 +1,4 @@
-#The fixed type
+# The fixed type
 
 The fixed type is a 16 bit number with 8 fractional bits.
 
