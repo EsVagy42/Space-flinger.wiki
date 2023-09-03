@@ -7,7 +7,9 @@ There are some functions declared in `fixed.c` for working with fixed numbers. T
 - sub (it is the same as using the `-` operator)
 - abs
 - sign
+
 There are also other functions defined but they shouldn't be used as they aren't efficient enough.
+
 - mul
 - div
 - sqr
